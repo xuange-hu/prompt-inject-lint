@@ -1,4 +1,5 @@
 # prompt-inject-lint
+[![ci](https://github.com/xuange-hu/prompt-inject-lint/actions/workflows/ci.yml/badge.svg)](https://github.com/xuange-hu/prompt-inject-lint/actions/workflows/ci.yml)
 
 **在 prompt / 工具描述 / RAG 文档进 LLM 之前，静态揪出注入诱导模式。**
 
