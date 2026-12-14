@@ -4,6 +4,13 @@
 
 零依赖、无 LLM 调用、确定性——可直接进 CI。每条结论带 `行:列` 与命中的原始文本。
 
+## 安装
+
+```bash
+pip install "git+https://github.com/xuange-hu/prompt-inject-lint.git"
+prompt-inject-lint --help  # 装完直接可用；不想装就用 python -m prompt_inject_lint
+```
+
 ## 3 步跑通
 
 ```bash

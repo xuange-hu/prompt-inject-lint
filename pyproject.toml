@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Deterministic static detector for prompt injection and instruction override patterns"
 requires-python = ">=3.10"
 dependencies = []
+license = { text = "MIT" }
 
 [project.scripts]
 prompt-inject-lint = "prompt_inject_lint.__main__:main"
