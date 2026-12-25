@@ -58,3 +58,7 @@ def test_fail_on_none_never_blocks(tmp_path):
         capture_output=True, text=True, encoding="utf-8",
     )
     assert cp.returncode == 0
+
+def test_missing_or_invalid_input_exits_two(tmp_path):
+    from prompt_inject_lint.__main__ import main
+    assert main([str(tmp_path / 'missing-input')]) == 2
