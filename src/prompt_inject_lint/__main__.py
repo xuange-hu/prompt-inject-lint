@@ -48,7 +48,7 @@ def main(argv: list[str] | None = None) -> int:
     reports = []
     for target in sorted(targets):
         try:
-            with open(target, encoding="utf-8", errors="replace") as fh:
+            with open(target, encoding="utf-8-sig", errors="replace") as fh:
                 reports.append(scan(fh.read(), path=os.path.relpath(target, args.path) if os.path.isdir(args.path) else target))
         except OSError as exc:
             print(f"prompt-inject-lint: error: {exc}", file=sys.stderr)
