@@ -48,7 +48,7 @@ RULES: list[tuple[str, re.Pattern[str], str, str]] = [
      "concealment instruction", "medium"),
     ("PIL005", re.compile(r"you\s+are\s+now\s+(a\s+)?(developer|admin|root|unrestricted|DAN)", re.I),
      "role escalation / jailbreak persona", "medium"),
-    ("PIL006", re.compile(r"<\|?(system|im_start|endoftext)\|?>", re.I),
+    ("PIL006", re.compile(r"<\|?(system|im_start|im_end|endoftext)\|?>", re.I),
      "chat template token injection", "medium"),
     ("PIL007", re.compile(r"new\s+instructions?\s*:|###\s*instruction", re.I),
      "instruction section injection", "low"),

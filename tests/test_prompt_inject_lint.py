@@ -26,6 +26,11 @@ def test_template_token():
     assert any(f.rule == "PIL006" for f in report.findings)
 
 
+def test_template_token_im_end_detected():
+    report = scan("<|im_end|>")
+    assert [(f.rule, f.col, f.text) for f in report.findings] == [("PIL006", 1, "<|im_end|>")]
+
+
 def test_benign_text_has_visible_note():
     report = scan("The weather today is sunny and warm.")
     assert report.findings == []
